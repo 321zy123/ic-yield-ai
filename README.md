@@ -89,7 +89,7 @@ python scripts/make_figures.py
 - `report/ic-yield-ai-report.docx`：可编辑的 Word 报告
 - `report/ic-yield-ai-report.pdf`：5 页 PDF（4 幅图、4 张表）
 - 报告首页已写入 GitHub 链接 `https://github.com/321zy123/ic-yield-ai`；学号、姓名仍留空，提交前请填写，并另存为 `学号-姓名.pdf`
-- 提交前需先在 GitHub 创建同名仓库 `ic-yield-ai` 并推送本地仓库，否则该链接暂时打不开
+- 代码仓库已上传至 `https://github.com/321zy123/ic-yield-ai`（main 分支，public）
 - 重新生成报告：
 
 ```bash
